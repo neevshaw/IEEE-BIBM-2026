@@ -1,0 +1,872 @@
+sampleID,studyID,condition,stages,three_group,four_group,ctrl_hyper,age,sex,BMI,sbp,dbp
+M0x14MCx1929,MetaCardis,Normal,NA,1,1,0,66,Male,23.89748,119.5,69.5
+M0x14MCx1706,MetaCardis,Normal,NA,1,1,0,52,Female,23.59283,118,74
+M0x14MCx2682,MetaCardis,Normal,NA,1,1,0,39,Female,18.75315,102.5,65.5
+M0x14MCx2365,MetaCardis,Normal,NA,1,1,0,56,Female,21.59865,110,72.5
+M0x14MCx1621,MetaCardis,Normal,NA,1,1,0,56,Female,20.70082,95.5,58
+M0x14MCx1965,MetaCardis,Normal,NA,1,1,0,29,Female,21.40557,110,68.5
+M0x14MCx3397,MetaCardis,Normal,NA,1,1,0,36,Female,20.0618,114,65.5
+M0x14MCx3348,MetaCardis,Normal,NA,1,1,0,63,Female,23.67257,113,68.5
+M0x14MCx2325,MetaCardis,Normal,NA,1,1,0,38,Female,21.08303,119,60
+M0x14MCx1798,MetaCardis,Normal,NA,1,1,0,60,Female,20.3125,116.5,65.5
+M0x14MCx1739,MetaCardis,Normal,NA,1,1,0,65,Female,22.51808,116,66
+M0x14MCx2563,MetaCardis,Normal,NA,1,1,0,26,Male,21.0471,110,54.5
+M0x14MCx1397,MetaCardis,Normal,NA,1,1,0,50,Female,20.71195,115,66
+M0x14MCx2741,MetaCardis,Normal,NA,1,1,0,38,Female,21.25998,96.5,53
+M0x14MCx2986,MetaCardis,Normal,NA,1,1,0,58,Female,22.22129,100.5,58
+M0x14MCx3150,MetaCardis,Normal,NA,1,1,0,22,Female,20.8326,119.5,64
+M0x14MCx2355,MetaCardis,Normal,NA,1,1,0,24,Female,21.24836,107,55.5
+M0x14MCx1302,MetaCardis,Normal,NA,1,1,0,69,Female,20.33748,115.5,68.5
+M0x14MCx2420,MetaCardis,Normal,NA,1,1,0,34,Female,25.25177,113.5,65
+M0x20MCx1837,MetaCardis,Normal,NA,1,1,0,43,Female,20.00457,109.5,71.5
+M0x20MCx2895,MetaCardis,Normal,NA,1,1,0,31,Female,20.54989,117.5,71.5
+M0x20MCx1122,MetaCardis,Normal,NA,1,1,0,24,Female,24.38237,111.5,64
+M0x20MCx2761,MetaCardis,Normal,NA,1,1,0,41,Female,21.96511,103,58
+M0x20MCx2787,MetaCardis,Normal,NA,1,1,0,48,Female,22.63042,113.5,58
+M0x20MCx1424,MetaCardis,Normal,NA,1,1,0,41,Female,21.10047,100.5,63
+M0x20MCx2483,MetaCardis,Normal,NA,1,1,0,53,Female,22.37696,95.5,58.5
+M0x20MCx2975,MetaCardis,Normal,NA,1,1,0,49,Female,20.26259,110,69.5
+M0x20MCx3337,MetaCardis,Normal,NA,1,1,0,64,Male,23.0642,115,62
+M0x20MCx3228,MetaCardis,Normal,NA,1,1,0,58,Female,21.85172,104,68
+M0x20MCx2896,MetaCardis,Normal,NA,1,1,0,53,Male,21.80089,107.5,61.5
+M0x20MCx2351,MetaCardis,Normal,NA,1,1,0,66,Female,19.12818,101.5,56
+M0x20MCx2085,MetaCardis,Normal,NA,1,1,0,66,Female,19.69328,108,63.5
+M0x20MCx1115,MetaCardis,Normal,NA,1,1,0,44,Female,17.9497,98,60.5
+M0x20MCx3335,MetaCardis,Normal,NA,1,1,0,63,Female,24.41185,114.5,66
+M0x20MCx2969,MetaCardis,Normal,NA,1,1,0,56,Female,23.17177,109,70.5
+M0x20MCx1264,MetaCardis,Normal,NA,1,1,0,54,Male,20.73813,112,64.5
+M0x20MCx1469,MetaCardis,Normal,NA,1,1,0,47,Female,21.44215,112,66
+M0x20MCx2542,MetaCardis,Normal,NA,1,1,0,46,Female,21.03338,110.5,77.5
+M0x20MCx2000,MetaCardis,Normal,NA,1,1,0,42,Female,22.38251,103.5,64
+M0x20MCx3099,MetaCardis,Normal,NA,1,1,0,57,Female,23.78121,119.5,63.5
+M0x20MCx2870,MetaCardis,Normal,NA,1,1,0,52,Female,23.0608,100.5,60.5
+M0x20MCx1184,MetaCardis,Normal,NA,1,1,0,50,Female,24.224,115.5,66.5
+M0x20MCx1756,MetaCardis,Normal,NA,1,1,0,64,Female,24.0601,109.5,62
+M0x20MCx2677,MetaCardis,Normal,NA,1,1,0,50,Female,21.60937,107.5,63.5
+M0x20MCx1478,MetaCardis,Normal,NA,1,1,0,59,Female,20.51263,99,61
+M0x20MCx2251,MetaCardis,Normal,NA,1,1,0,39,Female,24.72556,101.5,55
+M0x20MCx2745,MetaCardis,Normal,NA,1,1,0,24,Female,21.58303,97.5,57.5
+M0x20MCx1278,MetaCardis,Normal,NA,1,1,0,69,Female,21.87167,111,54.5
+M0x20MCx2024,MetaCardis,Normal,NA,1,1,0,60,Female,22.00255,115.5,64.5
+M0x20MCx1959,MetaCardis,Normal,NA,1,1,0,53,Female,24.16327,116,75
+M0x20MCx1634,MetaCardis,Normal,NA,1,1,0,64,Female,25.12046,112,67
+M0x20MCx2328,MetaCardis,Normal,NA,1,1,0,23,Female,19.85425,100,57
+M0x20MCx1665,MetaCardis,Normal,NA,1,1,0,46,Female,22.57977,100,57
+M0x20MCx1263,MetaCardis,Normal,NA,1,1,0,50,Female,22.86237,105,55
+M0x20MCx1181,MetaCardis,Normal,NA,1,1,0,37,Female,23.54824,102,66
+M0x20MCx1780,MetaCardis,Normal,NA,1,1,0,48,Female,21.37466,107,56.5
+M0x20MCx1871,MetaCardis,Normal,NA,1,1,0,34,Male,21.61575,118.5,60
+M0x20MCx2118,MetaCardis,Normal,NA,1,1,0,20,Female,23.75622,109,59.5
+M0x20MCx3402,MetaCardis,Normal,NA,1,1,0,25,Male,18.9802,109,55.5
+M0x20MCx3241,MetaCardis,Normal,NA,1,1,0,22,Female,22.37441,113.5,69
+M0x20MCx1941,MetaCardis,Normal,NA,1,1,0,34,Female,23.95123,119,75
+M0x20MCx3044,MetaCardis,Normal,NA,1,1,0,38,Female,21.49018,106.5,53
+M0x20MCx1125,MetaCardis,Normal,NA,1,1,0,69,Male,24.50845,117,63.5
+M0x20MCx1854,MetaCardis,Normal,NA,1,1,0,32,Female,22.83863,115,75
+M0x20MCx2759,MetaCardis,Normal,NA,1,1,0,30,Male,21.48094,102.5,54
+M0x20MCx1734,MetaCardis,Normal,NA,1,1,0,42,Female,22.11036,89.5,49
+M0x20MCx2634,MetaCardis,Normal,NA,1,1,0,32,Female,18.62732,108,67.5
+M0x20MCx2773,MetaCardis,Normal,NA,1,1,0,28,Female,20.06232,118,73.5
+M0x20MCx1366,MetaCardis,Normal,NA,1,1,0,37,Female,18.32491,100,61.5
+M0x20MCx3048,MetaCardis,Normal,NA,1,1,0,32,Male,23.83009,119,56.5
+M0x20MCx2581,MetaCardis,Normal,NA,1,1,0,35,Female,18.6634,104.5,64
+M0x20MCx1203,MetaCardis,Normal,NA,1,1,0,26,Male,23.10618,114,67.5
+M0x30MCx1112,MetaCardis,Normal,NA,1,1,0,65,Female,19.66855,95,62.5
+M0x30MCx1503,MetaCardis,Normal,NA,1,1,0,55,Female,21.064,112,65
+M0x30MCx2570,MetaCardis,Normal,NA,1,1,0,65,Female,20.27344,117.5,59.5
+M0x30MCx2605,MetaCardis,Normal,NA,1,1,0,58,Female,25.43084,117.5,61.5
+M0x30MCx3017,MetaCardis,Normal,NA,1,1,0,50,Male,25.18006,109.5,64.5
+M0x30MCx2746,MetaCardis,Normal,NA,1,1,0,64,Female,18.97169,111,72.5
+M0x30MCx2415,MetaCardis,Normal,NA,1,1,0,68,Female,24.39184,118.5,63.5
+M0x30MCx1180,MetaCardis,Normal,NA,1,1,0,56,Female,23.51418,112.5,76
+M0x30MCx2201,MetaCardis,Normal,NA,1,1,0,63,Female,21.26087,103.5,58.5
+M0x30MCx1618,MetaCardis,Normal,NA,1,1,0,56,Male,23.69576,114,68
+M0x30MCx1611,MetaCardis,Normal,NA,1,1,0,63,Female,21.64176,111,74.5
+M0x30MCx1417,MetaCardis,Normal,NA,1,1,0,60,Female,23.56512,115,63
+M0x30MCx1226,MetaCardis,Normal,NA,1,1,0,58,Female,20.57086,119.5,56.5
+M0x30MCx2573,MetaCardis,Normal,NA,1,1,0,64,Female,19.07369,111,63
+M0x30MCx1170,MetaCardis,Normal,NA,1,1,0,52,Female,21.60289,103.5,55.5
+M0x30MCx1586,MetaCardis,Normal,NA,1,1,0,46,Female,21.30395,102,58
+M0x30MCx1786,MetaCardis,Normal,NA,1,1,0,61,Female,21.97185,115.5,64
+M0x30MCx3414,MetaCardis,Normal,NA,1,1,0,43,Male,25.02216,114,58.5
+M0x14MCx1158,MetaCardis,Normal,NA,1,1,0,48,Female,21.20113,104,60.5
+M0x14MCx2932,MetaCardis,Normal,NA,1,1,0,49,Female,21.21809,111,70
+M0x14MCx2498,MetaCardis,Normal,NA,1,1,0,54,Male,24.33748,106.5,68.5
+M0x30MCx1828,MetaCardis,Normal,NA,1,1,0,66,Female,24.05754,110.5,65.5
+M0x30MCx3070,MetaCardis,Normal,NA,1,1,0,53,Male,24.53105,115.5,72
+M0x14MCx1768,MetaCardis,Normal,NA,1,1,0,51,Female,24.14062,118.5,71
+M0x14MCx2381,MetaCardis,Normal,NA,1,1,0,42,Female,19.75156,119,70
+M0x14MCx1485,MetaCardis,Normal,NA,1,1,0,55,Male,23.19614,102,54.5
+M0x14MCx2903,MetaCardis,Normal,NA,1,1,0,54,Female,20.83171,107.5,66.5
+M0x14MCx1724,MetaCardis,Normal,NA,1,1,0,62,Male,23.08135,115,71.5
+M0x14MCx2842,MetaCardis,Normal,NA,1,1,0,60,Male,22.67763,118.5,66
+M0x14MCx1118,MetaCardis,Normal,NA,1,1,0,58,Female,22.64779,111,75
+M0x14MCx1943,MetaCardis,Normal,NA,1,1,0,54,Female,20.84152,110,70
+M0x14MCx2641,MetaCardis,Normal,NA,1,1,0,29,Female,20.11322,110,69
+M0x14MCx2193,MetaCardis,Normal,NA,1,1,0,52,Male,21.69366,115.5,67.5
+M0x14MCx2269,MetaCardis,Normal,NA,1,1,0,63,Male,23.49086,108.5,65
+M0x14MCx2263,MetaCardis,Normal,NA,1,1,0,66,Male,21.50113,115.5,62.5
+M0x14MCx2945,MetaCardis,Normal,NA,1,1,0,67,Male,21.98166,116,61
+M0x14MCx1227,MetaCardis,Normal,NA,1,1,0,64,Male,23.24263,119,66
+M0x14MCx1953,MetaCardis,Normal,NA,1,1,0,58,Female,19.51312,114,68
+M0x14MCx1861,MetaCardis,Normal,NA,1,1,0,48,Male,19.66575,115.5,69
+M0x14MCx2749,MetaCardis,Normal,NA,1,1,0,54,Male,21.35467,118.5,65
+M0x14MCx3405,MetaCardis,Normal,NA,1,1,0,53,Female,23.04688,97,61
+M0x30MCx1787,MetaCardis,Normal,NA,1,1,0,53,Male,21.65084,119,60
+M0x30MCx3160,MetaCardis,Normal,NA,1,1,0,60,Female,24.46483,99.5,60.5
+M0x30MCx3183,MetaCardis,Normal,NA,1,1,0,50,Male,22.40741,117,62
+M0x30MCx2099,MetaCardis,Normal,NA,1,1,0,55,Male,21.57745,114,54
+M0x30MCx1722,MetaCardis,Normal,NA,1,1,0,64,Male,23.70982,103.5,62.5
+M0x30MCx2909,MetaCardis,Normal,NA,1,1,0,60,Female,18.76951,119.5,72.5
+M0x30MCx3065,MetaCardis,Normal,NA,1,1,0,68,Female,22.91299,107.5,61.5
+M0x30MCx2107,MetaCardis,Normal,NA,1,1,0,65,Male,24.57467,118.5,68
+M0x30MCx2425,MetaCardis,Normal,NA,1,1,0,57,Male,22.55462,112,64.5
+M0x30MCx2423,MetaCardis,Normal,NA,1,1,0,57,Male,23.89153,112.5,66.5
+M0x30MCx2760,MetaCardis,Normal,NA,1,1,0,71,Male,24.35966,114.5,63
+M0x30MCx2840,MetaCardis,Normal,NA,1,1,0,66,Male,23.43439,110.5,63
+M0x30MCx1172,MetaCardis,Normal,NA,1,1,0,61,Female,23.35352,116.5,66
+M0x30MCx1592,MetaCardis,Normal,NA,1,1,0,49,Female,22.56659,97,49.5
+M0x30MCx2149,MetaCardis,Normal,NA,1,1,0,45,Male,22.26686,119,68.5
+M0x30MCx3091,MetaCardis,Normal,NA,1,1,0,47,Female,22.01236,103,60.5
+M0x30MCx3340,MetaCardis,Normal,NA,1,1,0,65,Female,19.15429,114.5,68.5
+M0x13MCx2232,MetaCardis,Normal,NA,1,1,0,57,Male,24.94291,117,78.5
+M0x10MCx2862,MetaCardis,Normal,NA,1,1,0,48,Male,35.8705,119,79.5
+M0x10MCx2066,MetaCardis,Normal,NA,1,1,0,64,Female,40.11218,107,57.5
+M0x13MCx2401,MetaCardis,Normal,NA,1,1,0,61,Male,31.73294,102.5,62.5
+M0x10MCx3024,MetaCardis,Normal,NA,1,1,0,61,Male,49.96914,117.5,79
+M0x10MCx1755,MetaCardis,Normal,NA,1,1,0,59,Male,25.50052,109,60.5
+M0x10MCx1176,MetaCardis,Normal,NA,1,1,0,72,Male,30.90549,117,60
+M0x13MCx3383,MetaCardis,Normal,NA,1,1,0,45,Male,25.95919,106.5,62.5
+M0x13MCx1398,MetaCardis,Normal,NA,1,1,0,58,Female,28.77548,105.5,66
+M0x13MCx1818,MetaCardis,Normal,NA,1,1,0,56,Male,29.07412,115,79
+M0x30MCx3140,MetaCardis,Normal,NA,1,1,0,60,Male,29.58421,119,78
+M0x30MCx3384,MetaCardis,Normal,NA,1,1,0,70,Male,29.54733,116,64
+M0x30MCx1744,MetaCardis,Normal,NA,1,1,0,74,Male,32.65708,102,74.5
+M0x30MCx2770,MetaCardis,Normal,NA,1,1,0,64,Male,24.89495,108,71.5
+M0x30MCx2828,MetaCardis,Normal,NA,1,1,0,62,Female,23.83654,107.5,58
+M0x30MCx1415,MetaCardis,Normal,NA,1,1,0,50,Female,23.29882,107,54
+M0x30MCx2204,MetaCardis,Normal,NA,1,1,0,46,Male,29.13366,115.5,65.5
+M0x30MCx2158,MetaCardis,Normal,NA,1,1,0,48,Male,24.76454,117.5,72
+M0x30MCx1527,MetaCardis,Normal,NA,1,1,0,59,Male,27.00139,108,70
+M0x30MCx2183,MetaCardis,Normal,NA,1,1,0,69,Male,30.92509,100,51
+M0x30MCx3009,MetaCardis,Normal,NA,1,1,0,50,Female,23.63322,112,58
+M0x10MCx2340,MetaCardis,Normal,NA,1,1,0,33,Female,46.00438,115,73.5
+M0x10MCx1624,MetaCardis,Normal,NA,1,1,0,50,Female,26.50512,104.5,68.5
+M0x30MCx2497,MetaCardis,Normal,NA,1,1,0,53,Male,26.28805,111,71
+M0x30MCx1730,MetaCardis,Normal,NA,1,1,0,65,Female,37.65261,119,74.5
+M0x10MCx1272,MetaCardis,Normal,NA,1,1,0,27,Male,42.3854,117,63
+M0x10MCx2668,MetaCardis,Normal,NA,1,1,0,25,Female,47.49637,114.5,71.5
+M0x10MCx1971,MetaCardis,Normal,NA,1,1,0,29,Female,50.24093,114.5,71.5
+M0x10MCx2769,MetaCardis,Normal,NA,1,1,0,57,Male,43.56896,105,63.5
+M0x10MCx1436,MetaCardis,Normal,NA,1,1,0,21,Male,45.82755,115,67
+M0x10MCx2523,MetaCardis,Normal,NA,1,1,0,38,Female,44.83204,96.5,65
+M0x13MCx2625,MetaCardis,Normal,NA,1,1,0,48,Female,34.90144,109.5,69.5
+M0x20MCx2374,MetaCardis,Normal,NA,1,1,0,37,Female,60.03906,113.5,71
+M0x20MCx3389,MetaCardis,Normal,NA,1,1,0,38,Male,45.5163,106,61
+M0x20MCx2959,MetaCardis,Normal,NA,1,1,0,25,Female,42.35294,112.5,66.5
+M0x20MCx2210,MetaCardis,Normal,NA,1,1,0,35,Female,39.82867,116.5,67.5
+M0x10MCx1541,MetaCardis,Normal,NA,1,1,0,40,Male,33.1675,101,69
+NLF006,QinJ,Normal,NA,1,1,0,27,Female,17.8,115,70
+NLF008,QinJ,Normal,NA,1,1,0,26,Female,18.03,115,70
+NLF009,QinJ,Normal,NA,1,1,0,27,Female,18.99,110,70
+NLM002,QinJ,Normal,NA,1,1,0,23,Male,18.72,100,70
+NLM003,QinJ,Normal,NA,1,1,0,23,Male,19.49,100,60
+NLM004,QinJ,Normal,NA,1,1,0,24,Male,19.35,100,60
+NLM010,QinJ,Normal,NA,1,1,0,23,Male,19.96,100,70
+NLM016,QinJ,Normal,NA,1,1,0,23,Male,19.47,100,70
+NLM028,QinJ,Normal,NA,1,1,0,21,Male,19.05,115,60
+NLM029,QinJ,Normal,NA,1,1,0,25,Male,19.44,100,70
+NOF002,QinJ,Normal,NA,1,1,0,51,Female,26.56,100,70
+NOF009,QinJ,Normal,NA,1,1,0,26,Female,25.24,100,70
+NOM008,QinJ,Normal,NA,1,1,0,54,Male,26.57,110,70
+NOM012,QinJ,Normal,NA,1,1,0,32,Male,25.71,110,70
+NOM014,QinJ,Normal,NA,1,1,0,41,Male,25.1,115,65
+NOM015,QinJ,Normal,NA,1,1,0,32,Male,25.73,100,65
+NOM018,QinJ,Normal,NA,1,1,0,43,Male,25,110,70
+NOM019,QinJ,Normal,NA,1,1,0,26,Male,25.47,110,70
+NOM029,QinJ,Normal,NA,1,1,0,14,Male,32.58,110,70
+CON-001,QinJ,Normal,NA,1,1,0,21,Female,26.3,115,59
+CON-005,QinJ,Normal,NA,1,1,0,53,Female,26.67,92,60
+CON-009,QinJ,Normal,NA,1,1,0,46,Female,29.64,109,75
+CON-014,QinJ,Normal,NA,1,1,0,39,Female,26.35,118,71
+CON-032,QinJ,Normal,NA,1,1,0,26,Female,16.87,84,53
+CON-033,QinJ,Normal,NA,1,1,0,27,Female,23.92,102,73
+CON-034,QinJ,Normal,NA,1,1,0,27,Female,17.26,112,71
+CON-035,QinJ,Normal,NA,1,1,0,27,Female,17.4,102,63
+CON-037,QinJ,Normal,NA,1,1,0,28,Female,17.29,103,73
+CON-038,QinJ,Normal,NA,1,1,0,27,Female,18.75,106,68
+CON-043,QinJ,Normal,NA,1,1,0,41,Female,17.4,110,60
+CON-044,QinJ,Normal,NA,1,1,0,50,Female,21.08,116,60
+CON-045,QinJ,Normal,NA,1,1,0,54,Female,22.22,110,70
+CON-052,QinJ,Normal,NA,1,1,0,43,Female,16.65,116,70
+CON-053,QinJ,Normal,NA,1,1,0,60,Female,21.33,112,68
+CON-055,QinJ,Normal,NA,1,1,0,56,Female,20.81,110,70
+CON-056,QinJ,Normal,NA,1,1,0,50,Female,18.31,110,60
+CON-061,QinJ,Normal,NA,1,1,0,48,Female,24.06,112,70
+CON-063,QinJ,Normal,NA,1,1,0,35,Female,24.17,112,68
+CON-065,QinJ,Normal,NA,1,1,0,46,Female,21.56,110,65
+CON-066,QinJ,Normal,NA,1,1,0,45,Female,22.22,112,62
+CON-068,QinJ,Normal,NA,1,1,0,41,Female,21.21,112,63
+CON-070,QinJ,Normal,NA,1,1,0,48,Female,24.44,102,61
+CON-071,QinJ,Normal,NA,1,1,0,64,Female,24.86,107,63
+CON-075,QinJ,Normal,NA,1,1,0,34,Female,22.72,116,78
+CON-076,QinJ,Normal,NA,1,1,0,43,Female,19.63,117,65
+CON-077,QinJ,Normal,NA,1,1,0,41,Female,23.59,118,71
+CON-078,QinJ,Normal,NA,1,1,0,41,Female,22.94,111,68
+CON-079,QinJ,Normal,NA,1,1,0,60,Female,22.81,118,72
+CON-080,QinJ,Normal,NA,1,1,0,56,Female,22.04,110,60
+CON-087,QinJ,Normal,NA,1,1,0,38,Male,22.68,106,70
+CON-095,QinJ,Normal,NA,1,1,0,54,Male,23.36,118,78
+CON-097,QinJ,Normal,NA,1,1,0,57,Male,24.62,109,66
+CON-099,QinJ,Normal,NA,1,1,0,55,Male,23.36,115,64
+CON-104,QinJ,Normal,NA,1,1,0,55,Male,24.61,116,69
+CON-105,QinJ,Normal,NA,1,1,0,52,Male,22.22,112,62
+CON-106,QinJ,Normal,NA,1,1,0,46,Male,19.72,110,60
+Travel014,Keohane,Normal,NA,1,1,0,29,Female,27.4,116,71
+Travel017,Keohane,Normal,NA,1,1,0,34,Female,23.1,105,67
+Travel021,Keohane,Normal,NA,1,1,0,37,Female,31.2,110,72
+Travel027,Keohane,Normal,NA,1,1,0,67,Female,26.3,105,66
+Travel030,Keohane,Normal,NA,1,1,0,50,Female,31.7,101,73
+Travel031,Keohane,Normal,NA,1,1,0,57,Female,31.2,113,75
+Travel037,Keohane,Normal,NA,1,1,0,25,Female,26.1,107,61
+Travel068,Keohane,Normal,NA,1,1,0,24,Female,27.1,100,72
+Travel088,Keohane,Normal,NA,1,1,0,39,Female,38,114,64
+Travel089,Keohane,Normal,NA,1,1,0,32,Female,36.1,101,74
+Travel091,Keohane,Normal,NA,1,1,0,29,Female,23.9,118,72
+Travel095,Keohane,Normal,NA,1,1,0,37,Female,24.2,93,64
+Travel102,Keohane,Normal,NA,1,1,0,34,Female,22.4,118,76
+Travel104,Keohane,Normal,NA,1,1,0,47,Female,29.4,90,59
+Travel117,Keohane,Normal,NA,1,1,0,20,Female,28.5,107,59
+Travel125,Keohane,Normal,NA,1,1,0,29,Female,28.9,114,75
+Travel126,Keohane,Normal,NA,1,1,0,25,Female,24.7,117,75
+wHAXPI032597-41,ZhuF,Normal,NA,1,1,0,36,Male,22.23,117,68
+wHAXPI032598-42,ZhuF,Normal,NA,1,1,0,26,Female,21.22,110,70
+wHAXPI032599-45,ZhuF,Normal,NA,1,1,0,48,Female,20.83,110,60
+wHAXPI032600-47,ZhuF,Normal,NA,1,1,0,44,Female,21.05,100,70
+wHAXPI032616-26,ZhuF,Normal,NA,1,1,0,25,Female,22.07,100,60
+wHAXPI032618-28,ZhuF,Normal,NA,1,1,0,24,Female,18.29,115,75
+wHAXPI032619-29,ZhuF,Normal,NA,1,1,0,24,Female,19.53,112,74
+wHAXPI032621-34,ZhuF,Normal,NA,1,1,0,25,Female,17.58,90,56
+wHAXPI032660-40,ZhuF,Normal,NA,1,1,0,26,Female,20.43,92,68
+wHAXPI032662-42,ZhuF,Normal,NA,1,1,0,24,Male,21.45,116,70
+wHAXPI032663-45,ZhuF,Normal,NA,1,1,0,37,Female,20.45,90,60
+wHAXPI032781-50,ZhuF,Normal,NA,1,1,0,37,Female,25.39,100,72
+wHAXPI032785-75,ZhuF,Normal,NA,1,1,0,50,Female,20.24,89,50
+wHAXPI032786-80,ZhuF,Normal,NA,1,1,0,47,Female,26.71,102,64
+wHAXPI032787-89,ZhuF,Normal,NA,1,1,0,58,Female,25.07,101,67
+wHAXPI032793-23,ZhuF,Normal,NA,1,1,0,64,Male,22.77,117,69
+wHAXPI032799-29,ZhuF,Normal,NA,1,1,0,55,Female,17.85,117,70
+wHAXPI032802-34,ZhuF,Normal,NA,1,1,0,30,Female,21.09,107,74
+wHAXPI032803-36,ZhuF,Normal,NA,1,1,0,36,Female,19.31,98,61
+wHAXPI033823-40,ZhuF,Normal,NA,1,1,0,31,Female,24.39,100,60
+wHAXPI034453-52,ZhuF,Normal,NA,1,1,0,23,Female,19.72,119,76
+wHAXPI034465-71,ZhuF,Normal,NA,1,1,0,18,Male,21.6,117,76
+wHAXPI034926-15,ZhuF,Normal,NA,1,1,0,22,Male,19.88,112,70
+M0x14MCx1616,MetaCardis,Elevated,NA,2,2,1,63,Female,19.55902,124.5,72
+M0x14MCx1997,MetaCardis,Elevated,NA,2,2,1,70,Female,21.41094,124,61.5
+M0x14MCx2601,MetaCardis,Elevated,NA,2,2,1,64,Female,19.53077,121.5,65
+M0x14MCx1540,MetaCardis,Elevated,NA,2,2,1,55,Female,21.87822,123,63
+M0x14MCx1190,MetaCardis,Elevated,NA,2,2,1,65,Female,21.77975,123.5,63.5
+M0x14MCx2479,MetaCardis,Elevated,NA,2,2,1,46,Female,20.67276,128.5,76.5
+M0x14MCx1583,MetaCardis,Elevated,NA,2,2,1,62,Male,20.76,122.5,72
+M0x14MCx2756,MetaCardis,Elevated,NA,2,2,1,32,Female,20.87347,124,71
+M0x20MCx1393,MetaCardis,Elevated,NA,2,2,1,33,Male,24.86514,121.5,78
+M0x20MCx2929,MetaCardis,Elevated,NA,2,2,1,56,Female,23.04688,120.5,70.5
+M0x20MCx1559,MetaCardis,Elevated,NA,2,2,1,73,Female,22.41076,125.5,67.5
+M0x20MCx2265,MetaCardis,Elevated,NA,2,2,1,52,Female,21.52695,124.5,77
+M0x20MCx1631,MetaCardis,Elevated,NA,2,2,1,75,Female,23.43374,124.5,67.5
+M0x20MCx3119,MetaCardis,Elevated,NA,2,2,1,76,Male,21.49045,125,51
+M0x20MCx2885,MetaCardis,Elevated,NA,2,2,1,63,Female,24.53896,122,65.5
+M0x20MCx2368,MetaCardis,Elevated,NA,2,2,1,63,Female,23.22201,129.5,69
+M0x20MCx2039,MetaCardis,Elevated,NA,2,2,1,71,Female,24.08304,126.5,68
+M0x20MCx2631,MetaCardis,Elevated,NA,2,2,1,75,Male,25.18079,125.5,57
+M0x20MCx3308,MetaCardis,Elevated,NA,2,2,1,52,Male,25.02589,124,73.5
+M0x20MCx2465,MetaCardis,Elevated,NA,2,2,1,69,Female,21.13281,129,67.5
+M0x20MCx2233,MetaCardis,Elevated,NA,2,2,1,65,Female,23.23326,122.5,73
+M0x20MCx3108,MetaCardis,Elevated,NA,2,2,1,72,Male,23.95291,126.5,62.5
+M0x20MCx1717,MetaCardis,Elevated,NA,2,2,1,59,Male,25.46939,126,63
+M0x20MCx1252,MetaCardis,Elevated,NA,2,2,1,52,Male,23.49261,128.5,72
+M0x20MCx1868,MetaCardis,Elevated,NA,2,2,1,50,Female,25.41533,123,79
+M0x20MCx2016,MetaCardis,Elevated,NA,2,2,1,49,Female,20.97506,127.5,67.5
+M0x20MCx1673,MetaCardis,Elevated,NA,2,2,1,42,Male,22.83951,125,79.5
+M0x20MCx1790,MetaCardis,Elevated,NA,2,2,1,35,Male,24.2793,122,68
+M0x20MCx2344,MetaCardis,Elevated,NA,2,2,1,26,Female,21.66497,122,72.5
+M0x30MCx2022,MetaCardis,Elevated,NA,2,2,1,65,Female,20.38561,120,71.5
+M0x30MCx2166,MetaCardis,Elevated,NA,2,2,1,60,Female,21.08281,123.5,62.5
+M0x30MCx1774,MetaCardis,Elevated,NA,2,2,1,65,Male,23.30667,128.5,72
+M0x30MCx2735,MetaCardis,Elevated,NA,2,2,1,55,Female,24.1503,124,67
+M0x30MCx1116,MetaCardis,Elevated,NA,2,2,1,64,Female,23.38707,129,64.5
+M0x30MCx3314,MetaCardis,Elevated,NA,2,2,1,68,Female,20.55027,124,63.5
+M0x30MCx3375,MetaCardis,Elevated,NA,2,2,1,53,Female,19.19055,129,79
+M0x30MCx1314,MetaCardis,Elevated,NA,2,2,1,54,Male,23.89532,128.5,75.5
+M0x14MCx1399,MetaCardis,Elevated,NA,2,2,1,70,Male,25.36078,126.5,58
+M0x14MCx2393,MetaCardis,Elevated,NA,2,2,1,63,Male,22.03792,123,75
+M0x14MCx1209,MetaCardis,Elevated,NA,2,2,1,45,Male,24.70144,121,66.5
+M0x14MCx1747,MetaCardis,Elevated,NA,2,2,1,58,Female,21.41648,120.5,67
+M0x14MCx2587,MetaCardis,Elevated,NA,2,2,1,61,Female,20.81052,124,76
+M0x14MCx1916,MetaCardis,Elevated,NA,2,2,1,67,Male,21.38328,122.5,66
+M0x14MCx2162,MetaCardis,Elevated,NA,2,2,1,69,Male,20.74545,125.5,67
+M0x14MCx1578,MetaCardis,Elevated,NA,2,2,1,44,Female,24.58479,122,74.5
+M0x30MCx1321,MetaCardis,Elevated,NA,2,2,1,60,Male,23.55661,129,78.5
+M0x30MCx2619,MetaCardis,Elevated,NA,2,2,1,55,Male,23.15783,127,76.5
+M0x30MCx1993,MetaCardis,Elevated,NA,2,2,1,50,Male,24.25005,126.5,69.5
+M0x30MCx1748,MetaCardis,Elevated,NA,2,2,1,48,Male,24.9259,123.5,64.5
+M0x30MCx2041,MetaCardis,Elevated,NA,2,2,1,69,Male,21.86038,123,78.5
+M0x30MCx1451,MetaCardis,Elevated,NA,2,2,1,72,Female,21.62182,129,65.5
+M0x30MCx3237,MetaCardis,Elevated,NA,2,2,1,55,Male,24.16973,128.5,66.5
+M0x30MCx2473,MetaCardis,Elevated,NA,2,2,1,57,Male,25.18918,126.5,77.5
+M0x30MCx1556,MetaCardis,Elevated,NA,2,2,1,62,Female,23.10059,122,62.5
+M0x10MCx1563,MetaCardis,Elevated,NA,2,2,1,63,Female,27.42594,126,78.5
+M0x10MCx1206,MetaCardis,Elevated,NA,2,2,1,61,Male,34.6529,121.5,71.5
+M0x13MCx2282,MetaCardis,Elevated,NA,2,2,1,54,Male,31.35433,128.5,75.5
+M0x30MCx2414,MetaCardis,Elevated,NA,2,2,1,65,Male,26.51494,122,70
+M0x10MCx1390,MetaCardis,Elevated,NA,2,2,1,62,Male,31.82754,129.5,62
+M0x10MCx2044,MetaCardis,Elevated,NA,2,2,1,62,Male,31.20613,122.5,62.5
+M0x10MCx1810,MetaCardis,Elevated,NA,2,2,1,58,Male,34.74823,121,79.5
+M0x13MCx3311,MetaCardis,Elevated,NA,2,2,1,64,Female,28.59593,125.5,72
+M0x30MCx1972,MetaCardis,Elevated,NA,2,2,1,66,Male,25.74074,120.5,68
+M0x30MCx3103,MetaCardis,Elevated,NA,2,2,1,70,Male,24.48512,127,62
+M0x30MCx2312,MetaCardis,Elevated,NA,2,2,1,69,Female,30.52502,129.5,73
+M0x30MCx2445,MetaCardis,Elevated,NA,2,2,1,64,Male,30.1769,129,76.5
+M0x30MCx2451,MetaCardis,Elevated,NA,2,2,1,55,Male,32.08463,123,78.5
+M0x30MCx2881,MetaCardis,Elevated,NA,2,2,1,53,Male,28.30552,124.5,76.5
+M0x10MCx2444,MetaCardis,Elevated,NA,2,2,1,63,Female,40.84726,121.5,75.5
+M0x10MCx1574,MetaCardis,Elevated,NA,2,2,1,41,Female,37.56864,125.5,79
+M0x30MCx2059,MetaCardis,Elevated,NA,2,2,1,62,Female,27.90519,122.5,64.5
+M0x30MCx2544,MetaCardis,Elevated,NA,2,2,1,59,Male,32.85405,123,60
+M0x30MCx2061,MetaCardis,Elevated,NA,2,2,1,58,Female,23.45863,121,71
+M0x10MCx1865,MetaCardis,Elevated,NA,2,2,1,26,Female,36.78201,124.5,71
+M0x13MCx2005,MetaCardis,Elevated,NA,2,2,1,52,Female,43.03437,126,72.5
+M0x20MCx1759,MetaCardis,Elevated,NA,2,2,1,37,Female,50.23438,122,77.5
+M0x20MCx1488,MetaCardis,Elevated,NA,2,2,1,53,Female,47.51562,123,74.5
+M0x20MCx1376,MetaCardis,Elevated,NA,2,2,1,33,Female,57.3271,128.5,74
+M0x20MCx1341,MetaCardis,Elevated,NA,2,2,1,39,Male,42.57498,120.5,74.5
+M0x20MCx2687,MetaCardis,Elevated,NA,2,2,1,27,Male,41.17506,122,65
+M0x30MCx1516,MetaCardis,Elevated,NA,2,2,1,56,Female,35.53939,124,76.5
+NLF002,QinJ,Elevated,NA,2,2,1,34,Female,17.97,120,70
+NLF011,QinJ,Elevated,NA,2,2,1,25,Female,18.52,125,75
+NLF015,QinJ,Elevated,NA,2,2,1,59,Female,19.15,120,70
+NLM007,QinJ,Elevated,NA,2,2,1,22,Male,19.92,120,70
+NLM027,QinJ,Elevated,NA,2,2,1,22,Male,19.36,120,70
+NOF005,QinJ,Elevated,NA,2,2,1,32,Female,25.39,125,65
+NOM013,QinJ,Elevated,NA,2,2,1,42,Male,26.22,120,60
+NOM020,QinJ,Elevated,NA,2,2,1,24,Male,25.21,120,70
+NOM023,QinJ,Elevated,NA,2,2,1,46,Male,27.12,120,75
+CON-002,QinJ,Elevated,NA,2,2,1,53,Female,26.67,124,78
+CON-011,QinJ,Elevated,NA,2,2,1,49,Female,25.3,122,76
+CON-015,QinJ,Elevated,NA,2,2,1,42,Female,29.17,129,72
+CON-019,QinJ,Elevated,NA,2,2,1,48,Male,25.4,128,72
+CON-026,QinJ,Elevated,NA,2,2,1,40,Male,25.56,120,60
+CON-041,QinJ,Elevated,NA,2,2,1,56,Female,19.23,120,69
+CON-042,QinJ,Elevated,NA,2,2,1,54,Female,19.48,123,69
+CON-048,QinJ,Elevated,NA,2,2,1,52,Female,23.81,120,78
+CON-049,QinJ,Elevated,NA,2,2,1,58,Female,22.06,126,75
+CON-057,QinJ,Elevated,NA,2,2,1,41,Female,20.69,124,79
+CON-064,QinJ,Elevated,NA,2,2,1,46,Female,22.6,124,79
+CON-072,QinJ,Elevated,NA,2,2,1,41,Female,19.05,124,79
+CON-074,QinJ,Elevated,NA,2,2,1,41,Female,23.28,120,74
+CON-082,QinJ,Elevated,NA,2,2,1,53,Male,24.61,123,67
+CON-084,QinJ,Elevated,NA,2,2,1,69,Male,20.76,125,68
+CON-085,QinJ,Elevated,NA,2,2,1,39,Male,15.57,120,70
+Travel005,Keohane,Elevated,NA,2,2,1,36,Female,36.6,125,78
+Travel007,Keohane,Elevated,NA,2,2,1,29,Female,26.5,123,68
+Travel018,Keohane,Elevated,NA,2,2,1,58,Female,33.1,122,71
+Travel025,Keohane,Elevated,NA,2,2,1,18,Female,20.9,129,68
+Travel040,Keohane,Elevated,NA,2,2,1,37,Male,28.7,122,75
+Travel058,Keohane,Elevated,NA,2,2,1,42,Male,35.8,124,68
+Travel060,Keohane,Elevated,NA,2,2,1,20,Male,19.8,125,65
+Travel061,Keohane,Elevated,NA,2,2,1,18,Male,18.9,129,59
+Travel064,Keohane,Elevated,NA,2,2,1,25,Female,24.4,128,70
+Travel066,Keohane,Elevated,NA,2,2,1,50,Female,47.6,123,76
+Travel067,Keohane,Elevated,NA,2,2,1,26,Male,27.9,124,68
+Travel070,Keohane,Elevated,NA,2,2,1,35,Female,46.5,126,73
+Travel078,Keohane,Elevated,NA,2,2,1,26,Female,23.3,125,64
+Travel080,Keohane,Elevated,NA,2,2,1,46,Female,30.1,127,74
+Travel085,Keohane,Elevated,NA,2,2,1,38,Male,24.6,129,79
+Travel103,Keohane,Elevated,NA,2,2,1,30,Female,27.8,121,75
+Travel106,Keohane,Elevated,NA,2,2,1,18,Male,20.9,123,70
+Travel107,Keohane,Elevated,NA,2,2,1,32,Male,34.2,127,69
+Travel111,Keohane,Elevated,NA,2,2,1,25,Male,30.1,127,77
+Travel112,Keohane,Elevated,NA,2,2,1,22,Female,22.6,126,77
+Travel120,Keohane,Elevated,NA,2,2,1,28,Female,26,124,64
+Travel121,Keohane,Elevated,NA,2,2,1,27,Female,26.4,125,72
+Travel123,Keohane,Elevated,NA,2,2,1,60,Male,27.3,121,76
+wHAXPI032596-40,ZhuF,Elevated,NA,2,2,1,26,Female,18.67,123,71
+wHAXPI032659-39,ZhuF,Elevated,NA,2,2,1,35,Male,24.26,125,78
+wHAXPI032782-54,ZhuF,Elevated,NA,2,2,1,33,Female,23.44,124,75
+wHAXPI032788-111,ZhuF,Elevated,NA,2,2,1,49,Female,24.03,125,70
+wHAXPI032790-19,ZhuF,Elevated,NA,2,2,1,54,Male,21.67,128,75
+wHAXPI032791-21,ZhuF,Elevated,NA,2,2,1,49,Female,21.72,125,70
+wHAXPI032792-22,ZhuF,Elevated,NA,2,2,1,47,Male,19.44,120,68
+wHAXPI032798-28,ZhuF,Elevated,NA,2,2,1,47,Female,17.75,127,48
+wHAXPI033822-39,ZhuF,Elevated,NA,2,2,1,28,Male,23.67,120,75
+wHAXPI033832-61,ZhuF,Elevated,NA,2,2,1,31,Male,23.53,120,79
+wHAXPI034462-63,ZhuF,Elevated,NA,2,2,1,21,Male,17.72,120,79
+wHAXPI034921-9,ZhuF,Elevated,NA,2,2,1,23,Male,23.1,120,70
+M0x14MCx2088,MetaCardis,Stage 1,0,2,3,1,56,Female,21.22839,134,75.5
+M0x14MCx1313,MetaCardis,Stage 1,0,2,3,1,70,Female,23.34971,138,69.5
+M0x14MCx2494,MetaCardis,Stage 1,0,2,3,1,64,Female,22.884,131.5,70
+M0x14MCx2220,MetaCardis,Stage 1,0,2,3,1,70,Female,24.41524,132.5,66.5
+M0x14MCx2453,MetaCardis,Stage 1,0,2,3,1,46,Female,23.15722,127,86
+M0x14MCx2055,MetaCardis,Stage 1,0,2,3,1,61,Male,24.91937,132,79.5
+M0x20MCx2642,MetaCardis,Stage 1,0,2,3,1,73,Female,19.78015,133.5,67
+M0x20MCx1986,MetaCardis,Stage 1,0,2,3,1,51,Female,25.0883,132,81
+M0x20MCx2307,MetaCardis,Stage 1,0,2,3,1,71,Female,24.97704,135.5,82
+M0x20MCx2628,MetaCardis,Stage 1,0,2,3,1,50,Female,21.93868,128,84
+M0x20MCx1492,MetaCardis,Stage 1,0,2,3,1,65,Male,24.31517,138.5,80
+M0x20MCx2857,MetaCardis,Stage 1,0,2,3,1,26,Male,21.47196,131,66.5
+M0x20MCx2119,MetaCardis,Stage 1,0,2,3,1,52,Male,21.62018,137,84.5
+M0x20MCx2559,MetaCardis,Stage 1,0,2,3,1,38,Female,22.17303,127,83.5
+M0x30MCx2783,MetaCardis,Stage 1,0,2,3,1,62,Female,21.3741,130.5,78
+M0x30MCx2662,MetaCardis,Stage 1,0,2,3,1,65,Female,21.89626,132,75
+M0x30MCx2450,MetaCardis,Stage 1,0,2,3,1,65,Female,22.53163,138.5,73.5
+M0x30MCx1911,MetaCardis,Stage 1,0,2,3,1,60,Female,22.97668,131.5,74
+M0x30MCx2819,MetaCardis,Stage 1,0,2,3,1,70,Male,23.1123,135,60
+M0x30MCx1872,MetaCardis,Stage 1,0,2,3,1,64,Female,24.54759,138.5,72.5
+M0x30MCx2954,MetaCardis,Stage 1,0,2,3,1,51,Female,23.30015,132,75.5
+M0x30MCx1791,MetaCardis,Stage 1,0,2,3,1,64,Female,24.888,138,76
+M0x14MCx2237,MetaCardis,Stage 1,0,2,3,1,47,Male,23.27608,138,78
+M0x30MCx2775,MetaCardis,Stage 1,0,2,3,1,57,Female,23.62462,137.5,79
+M0x14MCx3378,MetaCardis,Stage 1,0,2,3,1,57,Male,23.12375,127.5,81.5
+M0x14MCx1551,MetaCardis,Stage 1,0,2,3,1,45,Male,19.39624,133.5,86
+M0x14MCx3320,MetaCardis,Stage 1,0,2,3,1,66,Male,19.84048,135,69.5
+M0x14MCx3258,MetaCardis,Stage 1,0,2,3,1,55,Female,22.26186,131.5,77
+M0x14MCx3229,MetaCardis,Stage 1,0,2,3,1,44,Male,22.77868,135,70
+M0x14MCx3050,MetaCardis,Stage 1,0,2,3,1,62,Male,21.38693,131.5,79
+M0x14MCx2437,MetaCardis,Stage 1,0,2,3,1,60,Female,22.02498,115,80
+M0x30MCx2990,MetaCardis,Stage 1,0,2,3,1,75,Male,24.68005,136,73
+M0x30MCx2179,MetaCardis,Stage 1,0,2,3,1,60,Male,24.08063,132,74
+M0x30MCx2327,MetaCardis,Stage 1,0,2,3,1,70,Male,19.27336,130.5,54.5
+M0x30MCx2720,MetaCardis,Stage 1,0,2,3,1,65,Male,22.59887,133,85.5
+M0x30MCx1201,MetaCardis,Stage 1,0,2,3,1,60,Male,19.66399,134.5,70
+M0x30MCx2081,MetaCardis,Stage 1,0,2,3,1,74,Female,19.84738,133.5,65
+M0x30MCx3171,MetaCardis,Stage 1,0,2,3,1,55,Female,23.42601,137.5,83.5
+M0x30MCx3152,MetaCardis,Stage 1,0,2,3,1,62,Male,24.35823,133.5,78
+M0x30MCx2941,MetaCardis,Stage 1,0,2,3,1,65,Male,22.75374,137.5,77
+M0x30MCx2822,MetaCardis,Stage 1,0,2,3,1,51,Male,22.64427,131.5,66.5
+M0x30MCx1966,MetaCardis,Stage 1,0,2,3,1,59,Male,20.01847,134,65
+M0x30MCx2654,MetaCardis,Stage 1,0,2,3,1,60,Male,24.37948,136.5,76.5
+M0x10MCx1529,MetaCardis,Stage 1,0,2,3,1,63,Male,39.13956,124,87.5
+M0x13MCx2963,MetaCardis,Stage 1,0,2,3,1,56,Male,28.63698,131.5,69
+M0x30MCx1405,MetaCardis,Stage 1,0,2,3,1,67,Male,28.31082,136,70
+M0x10MCx1140,MetaCardis,Stage 1,0,2,3,1,62,Female,36.28301,132,67
+M0x10MCx2839,MetaCardis,Stage 1,0,2,3,1,67,Female,42.29538,139.5,87
+M0x10MCx1745,MetaCardis,Stage 1,0,2,3,1,52,Male,30.38963,134.5,81.5
+M0x10MCx2262,MetaCardis,Stage 1,0,2,3,1,72,Male,25.70332,130,65
+M0x10MCx2392,MetaCardis,Stage 1,0,2,3,1,67,Male,29.04834,135.5,79
+M0x10MCx1936,MetaCardis,Stage 1,0,2,3,1,35,Male,36.1214,135.5,77
+M0x13MCx2621,MetaCardis,Stage 1,0,2,3,1,66,Female,30.70948,138.5,74
+M0x13MCx1381,MetaCardis,Stage 1,0,2,3,1,69,Female,28.87308,131,66.5
+M0x13MCx2054,MetaCardis,Stage 1,0,2,3,1,58,Male,26.16862,137.5,82.5
+M0x13MCx1416,MetaCardis,Stage 1,0,2,3,1,64,Male,28.37822,135.5,84.5
+M0x13MCx2743,MetaCardis,Stage 1,0,2,3,1,60,Female,25.87527,125,81.5
+M0x13MCx1553,MetaCardis,Stage 1,0,2,3,1,64,Male,29.30831,136,66
+M0x30MCx2501,MetaCardis,Stage 1,0,2,3,1,66,Male,27.25249,133,80.5
+M0x30MCx3369,MetaCardis,Stage 1,0,2,3,1,54,Male,31.05726,138.5,75
+M0x30MCx2352,MetaCardis,Stage 1,0,2,3,1,75,Male,32.45675,132,64
+M0x30MCx1597,MetaCardis,Stage 1,0,2,3,1,65,Male,31.5334,137.5,62.5
+M0x30MCx2206,MetaCardis,Stage 1,0,2,3,1,71,Male,23.92629,135,71
+M0x30MCx1646,MetaCardis,Stage 1,0,2,3,1,67,Male,26.87507,137.5,57.5
+M0x30MCx2480,MetaCardis,Stage 1,0,2,3,1,65,Male,24.64266,136.5,65.5
+M0x30MCx1601,MetaCardis,Stage 1,0,2,3,1,62,Male,25.18621,133.5,78.5
+M0x30MCx1193,MetaCardis,Stage 1,0,2,3,1,65,Male,30.15432,135.5,82
+M0x30MCx1881,MetaCardis,Stage 1,0,2,3,1,67,Male,22.54848,132,82
+M0x30MCx2966,MetaCardis,Stage 1,0,2,3,1,67,Male,26.62969,133.5,73
+M0x30MCx2920,MetaCardis,Stage 1,0,2,3,1,62,Male,25.93286,131.5,70.5
+M0x30MCx3100,MetaCardis,Stage 1,0,2,3,1,69,Male,25.82339,121.5,83
+M0x30MCx2543,MetaCardis,Stage 1,0,2,3,1,53,Female,30.00711,125,82
+M0x30MCx2911,MetaCardis,Stage 1,0,2,3,1,53,Male,29.11404,131.5,79.5
+M0x30MCx3061,MetaCardis,Stage 1,0,2,3,1,54,Female,25.10445,136.5,87
+M0x30MCx2661,MetaCardis,Stage 1,0,2,3,1,70,Male,34.50694,135.5,76.5
+M0x30MCx2140,MetaCardis,Stage 1,0,2,3,1,59,Male,34.05504,135.5,87.5
+M0x30MCx2676,MetaCardis,Stage 1,0,2,3,1,59,Male,31.45062,132,79.5
+M0x30MCx1637,MetaCardis,Stage 1,0,2,3,1,69,Male,36.5292,139.5,71.5
+M0x30MCx3221,MetaCardis,Stage 1,0,2,3,1,70,Male,26.0641,137,72.5
+M0x30MCx3376,MetaCardis,Stage 1,0,2,3,1,68,Male,25.01688,137.5,69
+M0x30MCx2092,MetaCardis,Stage 1,0,2,3,1,54,Male,27.69361,130.5,78
+M0x30MCx2777,MetaCardis,Stage 1,0,2,3,1,68,Female,27.28243,133.5,71
+M0x30MCx2995,MetaCardis,Stage 1,0,2,3,1,66,Male,27.05403,138,83
+M0x10MCx2113,MetaCardis,Stage 1,0,2,3,1,53,Female,33.54683,139,86
+M0x30MCx1174,MetaCardis,Stage 1,0,2,3,1,65,Female,25.73439,131.5,68.5
+M0x20MCx1351,MetaCardis,Stage 1,0,2,3,1,28,Female,56.75365,135.5,72
+M0x20MCx2362,MetaCardis,Stage 1,0,2,3,1,48,Female,41.00346,134,73.5
+M0x20MCx2531,MetaCardis,Stage 1,0,2,3,1,54,Female,34.70794,127,85.5
+M0x10MCx2246,MetaCardis,Stage 1,0,2,3,1,51,Female,45.86674,128.5,89
+M0x10MCx3012,MetaCardis,Stage 1,0,2,3,1,59,Female,35.00934,125,81
+M0x10MCx2460,MetaCardis,Stage 1,0,2,3,1,54,Male,36.39809,134,78.5
+M0x13MCx2033,MetaCardis,Stage 1,0,2,3,1,50,Male,30.37344,133,79.5
+M0x13MCx2458,MetaCardis,Stage 1,0,2,3,1,52,Female,33.39669,137.5,78.5
+M0x13MCx1648,MetaCardis,Stage 1,0,2,3,1,52,Male,28.67036,127,80
+M0x14MCx2789,MetaCardis,Stage 1,0,2,3,1,59,Female,29.74509,132,79.5
+M0x20MCx2962,MetaCardis,Stage 1,0,2,3,1,66,Male,28.47366,130,70.5
+M0x20MCx2651,MetaCardis,Stage 1,0,2,3,1,45,Male,25.48762,135.5,85
+M0x30MCx1901,MetaCardis,Stage 1,0,2,3,1,65,Male,24.47044,129,84
+M0x30MCx2534,MetaCardis,Stage 1,0,2,3,1,67,Female,20.63083,136,81.5
+M0x30MCx2027,MetaCardis,Stage 1,0,2,3,1,65,Female,22.41027,134.5,83
+M0x30MCx3213,MetaCardis,Stage 1,0,2,3,1,59,Male,32.96098,132,74
+M0x30MCx2826,MetaCardis,Stage 1,0,2,3,1,69,Male,29.94807,139.5,75
+M0x30MCx2413,MetaCardis,Stage 1,0,2,3,1,59,Female,36.3794,135,77.5
+M0x30MCx1878,MetaCardis,Stage 1,0,2,3,1,55,Female,32.61708,137,80.5
+M0x30MCx1303,MetaCardis,Stage 1,0,2,3,1,69,Male,26.05536,131,67.5
+M0x30MCx1336,MetaCardis,Stage 1,0,2,3,1,62,Male,28.42645,134,81.5
+M0x30MCx2561,MetaCardis,Stage 1,0,2,3,1,69,Female,27.59974,138.5,69
+M0x10MCx2386,MetaCardis,Stage 1,0,2,3,1,20,Female,55.50581,132.5,74.5
+M0x10MCx2860,MetaCardis,Stage 1,0,2,3,1,29,Female,41.17915,131,69.5
+M0x10MCx2058,MetaCardis,Stage 1,0,2,3,1,35,Female,50.41152,134.5,68.5
+M0x10MCx1472,MetaCardis,Stage 1,0,2,3,1,26,Female,45.83157,133,80
+M0x10MCx1847,MetaCardis,Stage 1,0,2,3,1,43,Female,48.8006,135,74
+M0x10MCx1746,MetaCardis,Stage 1,0,2,3,1,31,Male,39.53032,127.5,80
+M0x10MCx3060,MetaCardis,Stage 1,0,2,3,1,40,Female,39.10404,128,88.5
+M0x10MCx1823,MetaCardis,Stage 1,0,2,3,1,50,Female,37.88398,134,84.5
+M0x10MCx2448,MetaCardis,Stage 1,0,2,3,1,46,Male,47.24671,139,89
+M0x10MCx2139,MetaCardis,Stage 1,0,2,3,1,39,Male,37.31747,134.5,87.5
+M0x10MCx2407,MetaCardis,Stage 1,0,2,3,1,40,Female,60.80899,132,87.5
+M0x10MCx1150,MetaCardis,Stage 1,0,2,3,1,42,Female,39.85186,130,76
+M0x20MCx2964,MetaCardis,Stage 1,0,2,3,1,28,Female,48.11933,139.5,88.5
+M0x20MCx1537,MetaCardis,Stage 1,0,2,3,1,22,Female,35.00459,130,82
+M0x20MCx3033,MetaCardis,Stage 1,0,2,3,1,31,Female,45.36272,133,89
+M0x20MCx3055,MetaCardis,Stage 1,0,2,3,1,58,Female,38.9649,139,76.5
+M0x20MCx3210,MetaCardis,Stage 1,0,2,3,1,23,Male,54.26593,135.5,74.5
+M0x20MCx1726,MetaCardis,Stage 1,0,2,3,1,33,Male,53.9389,133,81.5
+M0x20MCx2972,MetaCardis,Stage 1,0,2,3,1,24,Female,46.71523,130,79.5
+M0x20MCx1245,MetaCardis,Stage 1,0,2,3,1,39,Male,44.94439,135,88
+M0x20MCx1126,MetaCardis,Stage 1,0,2,3,1,25,Female,45.64815,130.5,68.5
+M0x20MCx2524,MetaCardis,Stage 1,0,2,3,1,36,Male,49.39877,133,78
+M0x20MCx1482,MetaCardis,Stage 1,0,2,3,1,28,Female,47.16221,131,74
+M0x20MCx2802,MetaCardis,Stage 1,0,2,3,1,26,Female,42.82189,131.5,81.5
+M0x20MCx2832,MetaCardis,Stage 1,0,2,3,1,29,Female,42.16441,135.5,80.5
+M0x30MCx1497,MetaCardis,Stage 1,0,2,3,1,47,Female,28.63457,133.5,72
+M0x30MCx3124,MetaCardis,Stage 1,0,2,3,1,43,Female,39.55767,125,80.5
+NLF001,QinJ,Stage 1,0,2,3,1,31,Female,17.94,135,70
+NLF012,QinJ,Stage 1,0,2,3,1,27,Female,19.53,110,80
+NLF013,QinJ,Stage 1,0,2,3,1,32,Female,18.2,130,80
+NLF014,QinJ,Stage 1,0,2,3,1,37,Female,18.67,130,85
+NLM001,QinJ,Stage 1,0,2,3,1,32,Male,19.14,130,80
+NLM005,QinJ,Stage 1,0,2,3,1,42,Male,19.13,130,80
+NLM006,QinJ,Stage 1,0,2,3,1,24,Male,19.03,120,80
+NLM008,QinJ,Stage 1,0,2,3,1,22,Male,19.57,120,80
+NLM009,QinJ,Stage 1,0,2,3,1,24,Male,18.37,115,85
+NLM015,QinJ,Stage 1,0,2,3,1,23,Male,18.07,130,70
+NLM017,QinJ,Stage 1,0,2,3,1,23,Male,19.16,110,80
+NLM021,QinJ,Stage 1,0,2,3,1,25,Male,18.59,125,85
+NLM022,QinJ,Stage 1,0,2,3,1,29,Male,19.84,135,80
+NLM023,QinJ,Stage 1,0,2,3,1,38,Male,19.38,130,67
+NLM024,QinJ,Stage 1,0,2,3,1,23,Male,19.38,120,80
+NLM025,QinJ,Stage 1,0,2,3,1,19,Male,17.29,110,80
+NLM026,QinJ,Stage 1,0,2,3,1,24,Male,20.66,110,80
+NLM031,QinJ,Stage 1,0,2,3,1,33,Male,20.31,130,80
+NOF001,QinJ,Stage 1,0,2,3,1,45,Female,25.51,135,75
+NOF004,QinJ,Stage 1,0,2,3,1,33,Female,25.07,110,80
+NOF006,QinJ,Stage 1,0,2,3,1,35,Female,26.13,120,80
+NOF007,QinJ,Stage 1,0,2,3,1,32,Female,24.89,135,80
+NOF008,QinJ,Stage 1,0,2,3,1,30,Female,26.71,135,75
+NOF010,QinJ,Stage 1,0,2,3,1,40,Female,24.89,120,80
+NOF011,QinJ,Stage 1,0,2,3,1,30,Female,25.39,130,75
+NOF013,QinJ,Stage 1,0,2,3,1,41,Female,25.48,130,70
+NOM001,QinJ,Stage 1,0,2,3,1,48,Male,26.45,132,80
+NOM002,QinJ,Stage 1,0,2,3,1,68,Male,28.3,135,85
+NOM004,QinJ,Stage 1,0,2,3,1,32,Male,29.06,130,80
+NOM009,QinJ,Stage 1,0,2,3,1,33,Male,25.18,130,70
+NOM010,QinJ,Stage 1,0,2,3,1,30,Male,25.71,120,80
+NOM022,QinJ,Stage 1,0,2,3,1,23,Male,26.73,130,80
+NOM025,QinJ,Stage 1,0,2,3,1,28,Male,25.59,130,80
+NOM026,QinJ,Stage 1,0,2,3,1,52,Male,25.71,130,80
+NOM027,QinJ,Stage 1,0,2,3,1,38,Male,25.71,125,80
+CON-004,QinJ,Stage 1,0,2,3,1,55,Female,25.39,120,80
+CON-007,QinJ,Stage 1,0,2,3,1,55,Female,25.64,137,75
+CON-010,QinJ,Stage 1,0,2,3,1,42,Female,27.99,133,78
+CON-012,QinJ,Stage 1,0,2,3,1,44,Female,29.03,110,87
+CON-016,QinJ,Stage 1,0,2,3,1,28,Male,26.73,139,87
+CON-017,QinJ,Stage 1,0,2,3,1,27,Male,26.3,135,80
+CON-018,QinJ,Stage 1,0,2,3,1,28,Male,26.83,110,80
+CON-021,QinJ,Stage 1,0,2,3,1,57,Male,29.38,130,70
+CON-023,QinJ,Stage 1,0,2,3,1,50,Male,25.6,135,78
+CON-027,QinJ,Stage 1,0,2,3,1,45,Male,29.27,116,81
+CON-028,QinJ,Stage 1,0,2,3,1,53,Male,26.9,138,77
+CON-046,QinJ,Stage 1,0,2,3,1,67,Female,24.34,110,80
+CON-047,QinJ,Stage 1,0,2,3,1,45,Female,21.08,110,80
+CON-051,QinJ,Stage 1,0,2,3,1,61,Female,23.73,130,80
+CON-058,QinJ,Stage 1,0,2,3,1,47,Female,23.83,130,79
+CON-060,QinJ,Stage 1,0,2,3,1,44,Female,24.14,128,81
+CON-067,QinJ,Stage 1,0,2,3,1,45,Female,22.48,131,87
+CON-069,QinJ,Stage 1,0,2,3,1,46,Female,22.94,129,85
+CON-073,QinJ,Stage 1,0,2,3,1,46,Female,24.77,134,77
+CON-089,QinJ,Stage 1,0,2,3,1,55,Male,21.55,120,80
+CON-091,QinJ,Stage 1,0,2,3,1,50,Male,24.22,120,80
+CON-092,QinJ,Stage 1,0,2,3,1,70,Male,24.46,132,80
+CON-093,QinJ,Stage 1,0,2,3,1,40,Male,20.02,130,72
+CON-098,QinJ,Stage 1,0,2,3,1,62,Male,23.43,120,80
+CON-101,QinJ,Stage 1,0,2,3,1,42,Male,21.34,112,80
+CON-107,QinJ,Stage 1,0,2,3,1,44,Male,22.49,130,80
+Travel001,Keohane,Stage 1,0,2,3,1,45,Female,34.7,127,84
+Travel003,Keohane,Stage 1,0,2,3,1,48,Male,29.9,132,86
+Travel004,Keohane,Stage 1,0,2,3,1,41,Female,36.5,134,85
+Travel012,Keohane,Stage 1,0,2,3,1,30,Male,28.5,132,84
+Travel015,Keohane,Stage 1,0,2,3,1,34,Male,28.7,137,68
+Travel019,Keohane,Stage 1,0,2,3,1,48,Female,37.9,136,88
+Travel020,Keohane,Stage 1,0,2,3,1,28,Male,20.8,121,80
+Travel024,Keohane,Stage 1,0,2,3,1,55,Female,27.6,134,79
+Travel026,Keohane,Stage 1,0,2,3,1,38,Male,28.1,132,83
+Travel033,Keohane,Stage 1,0,2,3,1,18,Female,30.1,131,80
+Travel049,Keohane,Stage 1,0,2,3,1,52,Female,30.5,128,84
+Travel051,Keohane,Stage 1,0,2,3,1,34,Male,38.5,137,81
+Travel052,Keohane,Stage 1,0,2,3,1,33,Female,25.9,138,79
+Travel054,Keohane,Stage 1,0,2,3,1,36,Female,41.2,131,73
+Travel057,Keohane,Stage 1,0,2,3,1,45,Female,33.8,138,81
+Travel065,Keohane,Stage 1,0,2,3,1,51,Male,31.2,131,69
+Travel073,Keohane,Stage 1,0,2,3,1,59,Male,34.8,134,84
+Travel087,Keohane,Stage 1,0,2,3,1,52,Female,32.8,133,80
+Travel092,Keohane,Stage 1,0,2,3,1,46,Female,32.8,127,83
+Travel096,Keohane,Stage 1,0,2,3,1,46,Male,26.3,130,89
+Travel097,Keohane,Stage 1,0,2,3,1,18,Male,24.2,130,85
+Travel099,Keohane,Stage 1,0,2,3,1,29,Male,29.9,135,82
+Travel105,Keohane,Stage 1,0,2,3,1,49,Male,28.2,136,86
+Travel110,Keohane,Stage 1,0,2,3,1,34,Male,24.6,134,65
+Travel114,Keohane,Stage 1,0,2,3,1,35,Female,26.7,133,77
+Travel122,Keohane,Stage 1,0,2,3,1,40,Male,32.1,127,85
+Travel124,Keohane,Stage 1,0,2,3,1,59,Female,23.4,128,84
+Travel128,Keohane,Stage 1,0,2,3,1,38,Female,25.1,118,84
+wHAXPI032581-18,ZhuF,Stage 1,0,2,3,1,25,Female,19.47,120,80
+wHAXPI032582-19,ZhuF,Stage 1,0,2,3,1,31,Male,21.77,122,80
+wHAXPI032595-39,ZhuF,Stage 1,0,2,3,1,24,Male,22.86,120,80
+wHAXPI032617-27,ZhuF,Stage 1,0,2,3,1,24,Female,17.24,120,80
+wHAXPI032620-32,ZhuF,Stage 1,0,2,3,1,25,Female,22.04,120,80
+wHAXPI032622-36,ZhuF,Stage 1,0,2,3,1,38,Male,26.67,120,80
+wHAXPI032661-41,ZhuF,Stage 1,0,2,3,1,45,Female,20.7,118,80
+wHAXPI032696-31,ZhuF,Stage 1,0,2,3,1,26,Male,23.66,117,80
+wHAXPI032780-47,ZhuF,Stage 1,0,2,3,1,37,Male,28.07,120,80
+wHAXPI032783-63,ZhuF,Stage 1,0,2,3,1,28,Male,22.86,120,80
+wHAXPI032784-74,ZhuF,Stage 1,0,2,3,1,40,Male,25.86,120,80
+wHAXPI032789-18,ZhuF,Stage 1,0,2,3,1,59,Male,24.28,124,82
+wHAXPI032794-24,ZhuF,Stage 1,0,2,3,1,49,Male,27.45,120,83
+wHAXPI032797-27,ZhuF,Stage 1,0,2,3,1,59,Female,22.03,133,68
+wHAXPI032800-31,ZhuF,Stage 1,0,2,3,1,48,Male,23.84,120,83
+wHAXPI033635-78,ZhuF,Stage 1,0,2,3,1,36,Female,23.37,120,80
+wHAXPI033788-13,ZhuF,Stage 1,0,2,3,1,27,Female,17.91,100,83
+wHAXPI033789-15,ZhuF,Stage 1,0,2,3,1,27,Female,21.08,118,80
+wHAXPI033820-35,ZhuF,Stage 1,0,2,3,1,32,Male,22.39,125,88
+wHAXPI033821-36,ZhuF,Stage 1,0,2,3,1,28,Female,19.53,120,80
+wHAXPI033824-41,ZhuF,Stage 1,0,2,3,1,18,Female,19.83,120,80
+wHAXPI033833-63,ZhuF,Stage 1,0,2,3,1,26,Male,24,131,80
+wHAXPI034447-36,ZhuF,Stage 1,0,2,3,1,25,Female,20.89,120,80
+wHAXPI034448-37,ZhuF,Stage 1,0,2,3,1,27,Female,19.2,112,80
+wHAXPI034449-39,ZhuF,Stage 1,0,2,3,1,42,Female,20.2,116,80
+wHAXPI034450-40,ZhuF,Stage 1,0,2,3,1,24,Male,20.72,120,80
+wHAXPI034451-47,ZhuF,Stage 1,0,2,3,1,22,Male,18.04,120,80
+wHAXPI034452-50,ZhuF,Stage 1,0,2,3,1,24,Male,19.53,120,80
+wHAXPI034454-53,ZhuF,Stage 1,0,2,3,1,22,Male,21.22,118,80
+wHAXPI034455-54,ZhuF,Stage 1,0,2,3,1,23,Male,22.6,116,80
+wHAXPI034459-60,ZhuF,Stage 1,0,2,3,1,22,Male,22.22,110,80
+wHAXPI034460-61,ZhuF,Stage 1,0,2,3,1,22,Male,18.31,121,82
+wHAXPI034461-62,ZhuF,Stage 1,0,2,3,1,23,Male,21.8,120,80
+wHAXPI034463-68,ZhuF,Stage 1,0,2,3,1,21,Male,22.49,119,82
+wHAXPI034464-70,ZhuF,Stage 1,0,2,3,1,20,Male,28.39,124,81
+wHAXPI034466-72,ZhuF,Stage 1,0,2,3,1,18,Male,21.8,120,80
+wHAXPI034467-73,ZhuF,Stage 1,0,2,3,1,25,Female,20.31,120,80
+wHAXPI034468-74,ZhuF,Stage 1,0,2,3,1,22,Female,18.34,120,80
+wHAXPI034918-16,ZhuF,Stage 1,0,2,3,1,24,Female,19.63,116,80
+wHAXPI034919-17,ZhuF,Stage 1,0,2,3,1,21,Male,19.75,110,85
+wHAXPI034920-8,ZhuF,Stage 1,0,2,3,1,21,Male,17.99,123,80
+wHAXPI034922-11,ZhuF,Stage 1,0,2,3,1,21,Male,23.15,120,80
+wHAXPI034923-12,ZhuF,Stage 1,0,2,3,1,22,Male,21.13,110,82
+M0x14MCx2468,MetaCardis,Stage 2,1,3,4,1,62,Male,23.91582,158,91.5
+M0x14MCx2510,MetaCardis,Stage 2,1,3,4,1,64,Female,23.63921,165,77
+M0x14MCx3041,MetaCardis,Stage 2,1,3,4,1,66,Female,22.40594,145,63.5
+M0x14MCx1612,MetaCardis,Stage 2,1,3,4,1,65,Female,22.5,141,80
+M0x14MCx2429,MetaCardis,Stage 2,1,3,4,1,42,Male,23.88453,145,72
+M0x20MCx1925,MetaCardis,Stage 2,1,3,4,1,56,Female,24.92188,141,73.5
+M0x20MCx2988,MetaCardis,Stage 2,1,3,4,1,41,Male,25.15432,143,75
+M0x20MCx3020,MetaCardis,Stage 2,1,3,4,1,66,Female,21.63453,146.5,66
+M0x20MCx1830,MetaCardis,Stage 2,1,3,4,1,74,Female,18.84298,144,61.5
+M0x20MCx1332,MetaCardis,Stage 2,1,3,4,1,74,Male,20.28123,152.5,66.5
+M0x20MCx1708,MetaCardis,Stage 2,1,3,4,1,57,Female,23.74948,160.5,77
+M0x20MCx2717,MetaCardis,Stage 2,1,3,4,1,62,Female,22.39077,140.5,77
+M0x20MCx3094,MetaCardis,Stage 2,1,3,4,1,31,Female,22.83779,141,92
+M0x30MCx2009,MetaCardis,Stage 2,1,3,4,1,75,Male,22.528,147,79
+M0x30MCx1792,MetaCardis,Stage 2,1,3,4,1,65,Female,24.11172,144,70
+M0x30MCx3118,MetaCardis,Stage 2,1,3,4,1,59,Female,24.31522,161.5,84
+M0x30MCx2811,MetaCardis,Stage 2,1,3,4,1,70,Female,18.77292,140.5,74
+M0x30MCx1517,MetaCardis,Stage 2,1,3,4,1,65,Female,21.84015,153.5,67.5
+M0x30MCx3291,MetaCardis,Stage 2,1,3,4,1,70,Female,22.92375,145,70.5
+M0x30MCx1569,MetaCardis,Stage 2,1,3,4,1,66,Female,21.63332,160,76.5
+M0x30MCx3345,MetaCardis,Stage 2,1,3,4,1,55,Female,21.01933,149.5,74.5
+M0x30MCx3000,MetaCardis,Stage 2,1,3,4,1,70,Female,18.83033,183.5,102
+M0x30MCx1996,MetaCardis,Stage 2,1,3,4,1,62,Male,22.01071,142,83
+M0x30MCx3180,MetaCardis,Stage 2,1,3,4,1,50,Female,20.58753,154,91.5
+M0x30MCx1308,MetaCardis,Stage 2,1,3,4,1,67,Female,22.24368,152.5,82.5
+M0x14MCx2670,MetaCardis,Stage 2,1,3,4,1,69,Male,21.7711,148,75
+M0x14MCx2961,MetaCardis,Stage 2,1,3,4,1,64,Male,22.69896,154,79.5
+M0x14MCx2645,MetaCardis,Stage 2,1,3,4,1,61,Female,19.65119,140,76
+M0x14MCx1775,MetaCardis,Stage 2,1,3,4,1,64,Male,24.18498,150,78
+M0x14MCx2979,MetaCardis,Stage 2,1,3,4,1,66,Male,21.34912,146.5,75.5
+M0x14MCx1910,MetaCardis,Stage 2,1,3,4,1,66,Male,24.04159,148.5,86.5
+M0x14MCx2968,MetaCardis,Stage 2,1,3,4,1,70,Male,20.59199,143.5,88
+M0x14MCx1914,MetaCardis,Stage 2,1,3,4,1,63,Male,23.92314,145.5,93
+M0x14MCx2818,MetaCardis,Stage 2,1,3,4,1,55,Male,22.11127,147.5,88.5
+M0x14MCx1363,MetaCardis,Stage 2,1,3,4,1,62,Male,24.20309,156.5,88
+M0x30MCx1917,MetaCardis,Stage 2,1,3,4,1,70,Male,21.75964,157.5,80
+M0x30MCx1259,MetaCardis,Stage 2,1,3,4,1,55,Male,22.92189,143,79.5
+M0x30MCx2529,MetaCardis,Stage 2,1,3,4,1,75,Male,21.02857,151.5,58
+M0x30MCx3030,MetaCardis,Stage 2,1,3,4,1,70,Male,24.64967,146,74.5
+M0x30MCx2334,MetaCardis,Stage 2,1,3,4,1,69,Male,18.38552,164.5,75
+M0x30MCx1270,MetaCardis,Stage 2,1,3,4,1,70,Male,24.85964,141,70
+M0x30MCx2349,MetaCardis,Stage 2,1,3,4,1,63,Male,24.63003,150.5,74
+M0x30MCx2574,MetaCardis,Stage 2,1,3,4,1,67,Male,25.20816,148.5,69.5
+M0x30MCx1860,MetaCardis,Stage 2,1,3,4,1,54,Female,24.80156,140.5,79.5
+M0x30MCx2298,MetaCardis,Stage 2,1,3,4,1,54,Female,24.42698,145.5,85
+M0x30MCx2168,MetaCardis,Stage 2,1,3,4,1,72,Female,19.71504,159.5,75
+M0x10MCx1585,MetaCardis,Stage 2,1,3,4,1,49,Male,42.37122,156.5,105
+M0x10MCx1350,MetaCardis,Stage 2,1,3,4,1,60,Male,32.21453,144.5,90.5
+M0x13MCx2699,MetaCardis,Stage 2,1,3,4,1,58,Male,30.17402,144.5,72
+M0x30MCx1163,MetaCardis,Stage 2,1,3,4,1,53,Male,28.73457,142.5,80
+M0x30MCx2354,MetaCardis,Stage 2,1,3,4,1,69,Female,26.39527,146.5,69
+M0x30MCx2316,MetaCardis,Stage 2,1,3,4,1,70,Female,27.71593,151,84.5
+M0x30MCx1649,MetaCardis,Stage 2,1,3,4,1,54,Male,33.61295,154.5,84
+M0x10MCx1667,MetaCardis,Stage 2,1,3,4,1,51,Male,33.65114,144,96.5
+M0x10MCx2550,MetaCardis,Stage 2,1,3,4,1,72,Female,24.8,146.5,76.5
+M0x13MCx2965,MetaCardis,Stage 2,1,3,4,1,61,Male,29.70677,142,80.5
+M0x14MCx1940,MetaCardis,Stage 2,1,3,4,1,69,Male,29.84092,164.5,93.5
+M0x30MCx1197,MetaCardis,Stage 2,1,3,4,1,70,Male,25.55556,164,72.5
+M0x30MCx2708,MetaCardis,Stage 2,1,3,4,1,64,Male,27.72617,144.5,93
+M0x30MCx1479,MetaCardis,Stage 2,1,3,4,1,58,Male,25.42193,155.5,91.5
+M0x30MCx1980,MetaCardis,Stage 2,1,3,4,1,63,Male,31.28649,151,93.5
+M0x30MCx2499,MetaCardis,Stage 2,1,3,4,1,62,Male,30.27971,134,93.5
+M0x30MCx1235,MetaCardis,Stage 2,1,3,4,1,69,Male,24.28139,161.5,89.5
+M0x30MCx3263,MetaCardis,Stage 2,1,3,4,1,71,Female,27.01208,143,70
+M0x30MCx1782,MetaCardis,Stage 2,1,3,4,1,65,Male,24.95377,144,84
+M0x30MCx3379,MetaCardis,Stage 2,1,3,4,1,75,Female,23.56194,177.5,76
+M0x30MCx2700,MetaCardis,Stage 2,1,3,4,1,70,Male,30.39835,140.5,78
+M0x30MCx1266,MetaCardis,Stage 2,1,3,4,1,69,Male,30.70894,156,82.5
+M0x30MCx2281,MetaCardis,Stage 2,1,3,4,1,70,Male,32.31293,156,69.5
+M0x30MCx2015,MetaCardis,Stage 2,1,3,4,1,59,Male,29.31197,141.5,80.5
+M0x30MCx1335,MetaCardis,Stage 2,1,3,4,1,75,Female,35.27975,141,76
+M0x30MCx2568,MetaCardis,Stage 2,1,3,4,1,70,Male,29.58709,147,77.5
+M0x30MCx1280,MetaCardis,Stage 2,1,3,4,1,67,Male,27.8348,157,72.5
+M0x30MCx2363,MetaCardis,Stage 2,1,3,4,1,70,Male,24.31931,155,90
+M0x30MCx1664,MetaCardis,Stage 2,1,3,4,1,65,Female,29.22913,150.5,94.5
+M0x30MCx2790,MetaCardis,Stage 2,1,3,4,1,71,Female,25.625,143,75
+M0x30MCx1824,MetaCardis,Stage 2,1,3,4,1,68,Male,28.96684,183.5,84.5
+M0x10MCx2097,MetaCardis,Stage 2,1,3,4,1,23,Female,51.19116,133.5,107.5
+M0x30MCx3243,MetaCardis,Stage 2,1,3,4,1,49,Female,31.32595,172.5,94
+M0x10MCx2294,MetaCardis,Stage 2,1,3,4,1,46,Male,33.8155,146,55.5
+M0x30MCx1566,MetaCardis,Stage 2,1,3,4,1,58,Male,26.27729,156.5,85.5
+M0x30MCx2675,MetaCardis,Stage 2,1,3,4,1,50,Male,29.06593,144,93
+M0x30MCx3366,MetaCardis,Stage 2,1,3,4,1,52,Female,23.24341,145,82
+M0x30MCx1636,MetaCardis,Stage 2,1,3,4,1,57,Male,28.69265,144,77
+M0x30MCx3025,MetaCardis,Stage 2,1,3,4,1,67,Female,35.37041,150.5,74
+M0x30MCx3128,MetaCardis,Stage 2,1,3,4,1,64,Male,33.36069,155,84
+M0x30MCx2131,MetaCardis,Stage 2,1,3,4,1,65,Male,24.06716,155.5,80.5
+M0x30MCx2353,MetaCardis,Stage 2,1,3,4,1,75,Male,32.79743,170.5,75.5
+M0x30MCx1196,MetaCardis,Stage 2,1,3,4,1,70,Male,30.47186,143.5,83
+M0x30MCx3058,MetaCardis,Stage 2,1,3,4,1,69,Male,27.36397,145.5,62.5
+M0x30MCx1712,MetaCardis,Stage 2,1,3,4,1,75,Male,29.34222,142,79.5
+M0x30MCx2096,MetaCardis,Stage 2,1,3,4,1,59,Female,31.54556,157,77
+M0x30MCx2257,MetaCardis,Stage 2,1,3,4,1,67,Male,31.18184,142.5,75.5
+M0x30MCx3214,MetaCardis,Stage 2,1,3,4,1,72,Female,27.58834,149,68
+M0x13MCx1598,MetaCardis,Stage 2,1,3,4,1,49,Female,35.01389,127.5,90
+M0x20MCx1948,MetaCardis,Stage 2,1,3,4,1,22,Male,37.51879,141,90.5
+M0x20MCx1557,MetaCardis,Stage 2,1,3,4,1,49,Female,49.65134,145.5,90.5
+M0x30MCx3204,MetaCardis,Stage 2,1,3,4,1,57,Female,34.13147,159,84.5
+M0x10MCx1844,MetaCardis,Stage 2,1,3,4,1,49,Female,36.20954,140.5,95
+M0x20MCx2716,MetaCardis,Stage 2,1,3,4,1,61,Female,35.58793,155,95
+M0x30MCx3023,MetaCardis,Stage 2,1,3,4,1,70,Female,27.4762,154,84
+M0x30MCx2869,MetaCardis,Stage 2,1,3,4,1,65,Female,24.66325,148.5,70.5
+M0x30MCx2337,MetaCardis,Stage 2,1,3,4,1,69,Female,31.36286,151,77
+M0x30MCx3362,MetaCardis,Stage 2,1,3,4,1,65,Female,33.29502,169,74
+M0x30MCx2565,MetaCardis,Stage 2,1,3,4,1,60,Male,27.90034,148.5,92.5
+M0x30MCx1373,MetaCardis,Stage 2,1,3,4,1,65,Female,26.77005,170,103
+M0x30MCx3250,MetaCardis,Stage 2,1,3,4,1,63,Male,26.59703,141.5,77.5
+M0x30MCx3236,MetaCardis,Stage 2,1,3,4,1,53,Male,25.95568,142.5,82
+M0x10MCx1518,MetaCardis,Stage 2,1,3,4,1,42,Female,70.08356,141,92.5
+M0x10MCx1483,MetaCardis,Stage 2,1,3,4,1,43,Female,43.40053,146.5,93.5
+M0x10MCx1985,MetaCardis,Stage 2,1,3,4,1,48,Female,41.45879,141.5,92
+M0x10MCx1904,MetaCardis,Stage 2,1,3,4,1,21,Male,36.20361,140.5,91.5
+M0x10MCx3022,MetaCardis,Stage 2,1,3,4,1,34,Female,44.64126,144,88
+M0x10MCx1225,MetaCardis,Stage 2,1,3,4,1,37,Male,49.23561,153.5,83.5
+M0x10MCx2200,MetaCardis,Stage 2,1,3,4,1,38,Male,46.99078,153.5,115.5
+M0x10MCx2301,MetaCardis,Stage 2,1,3,4,1,44,Female,33.76977,141,85.5
+M0x10MCx1171,MetaCardis,Stage 2,1,3,4,1,44,Female,39.01318,149,96
+M0x10MCx2433,MetaCardis,Stage 2,1,3,4,1,49,Female,40.33058,133.5,102.5
+M0x10MCx1510,MetaCardis,Stage 2,1,3,4,1,40,Female,39.62839,140.5,100.5
+M0x10MCx1162,MetaCardis,Stage 2,1,3,4,1,46,Female,36.61789,141.5,73
+M0x10MCx2441,MetaCardis,Stage 2,1,3,4,1,56,Female,54.02638,157.5,92
+M0x10MCx1458,MetaCardis,Stage 2,1,3,4,1,30,Male,39.61601,160.5,93
+M0x10MCx1418,MetaCardis,Stage 2,1,3,4,1,39,Female,43.05389,51,98.5
+M0x20MCx1148,MetaCardis,Stage 2,1,3,4,1,46,Female,49.30612,155,99
+M0x20MCx1281,MetaCardis,Stage 2,1,3,4,1,34,Female,41.45003,147,101
+M0x20MCx1152,MetaCardis,Stage 2,1,3,4,1,32,Female,37.34375,140,87.5
+M0x20MCx2329,MetaCardis,Stage 2,1,3,4,1,32,Female,61.08025,141,90
+M0x20MCx2882,MetaCardis,Stage 2,1,3,4,1,27,Female,50.39708,143.5,82
+M0x30MCx3364,MetaCardis,Stage 2,1,3,4,1,48,Female,37.29911,185,111
+NLF005,QinJ,Stage 2,1,3,4,1,44,Female,19.33,140,90
+NLF007,QinJ,Stage 2,1,3,4,1,39,Female,20.57,130,90
+NLF010,QinJ,Stage 2,1,3,4,1,35,Female,20.17,140,90
+NLM032,QinJ,Stage 2,1,3,4,1,39,Male,19.49,140,80
+NOF012,QinJ,Stage 2,1,3,4,1,38,Female,25.81,135,90
+NOF014,QinJ,Stage 2,1,3,4,1,42,Female,25.59,130,90
+NOM005,QinJ,Stage 2,1,3,4,1,46,Male,25.4,140,90
+NOM007,QinJ,Stage 2,1,3,4,1,72,Male,23.66,160,100
+NOM016,QinJ,Stage 2,1,3,4,1,37,Male,24.77,140,90
+NOM017,QinJ,Stage 2,1,3,4,1,39,Male,27.24,135,90
+NOM028,QinJ,Stage 2,1,3,4,1,47,Male,26.57,140,80
+CON-003,QinJ,Stage 2,1,3,4,1,61,Female,25.07,140,80
+CON-006,QinJ,Stage 2,1,3,4,1,52,Female,26,146,70
+CON-013,QinJ,Stage 2,1,3,4,1,48,Female,28.19,145,76
+CON-022,QinJ,Stage 2,1,3,4,1,53,Male,26.77,131,94
+CON-029,QinJ,Stage 2,1,3,4,1,54,Male,26.78,210,121
+CON-040,QinJ,Stage 2,1,3,4,1,44,Female,24.97,140,90
+CON-059,QinJ,Stage 2,1,3,4,1,49,Female,23.92,119,92
+CON-062,QinJ,Stage 2,1,3,4,1,47,Female,21.64,155,95
+CON-086,QinJ,Stage 2,1,3,4,1,67,Male,24.02,124,90
+CON-096,QinJ,Stage 2,1,3,4,1,59,Male,20.45,120,90
+Travel002,Keohane,Stage 2,1,3,4,1,52,Male,32.4,156,97
+Travel006,Keohane,Stage 2,1,3,4,1,40,Male,28.4,147,84
+Travel008,Keohane,Stage 2,1,3,4,1,24,Male,34.6,143,62
+Travel009,Keohane,Stage 2,1,3,4,1,25,Male,33.4,142,71
+Travel010,Keohane,Stage 2,1,3,4,1,28,Male,35.3,161,97
+Travel011,Keohane,Stage 2,1,3,4,1,55,Male,37.5,171,95
+Travel016,Keohane,Stage 2,1,3,4,1,51,Female,30,147,75
+Travel022,Keohane,Stage 2,1,3,4,1,72,Female,31.6,143,88
+Travel028,Keohane,Stage 2,1,3,4,1,56,Female,33.3,146,92
+Travel036,Keohane,Stage 2,1,3,4,1,59,Female,35.2,150,87
+Travel038,Keohane,Stage 2,1,3,4,1,57,Male,30.8,190,95
+Travel039,Keohane,Stage 2,1,3,4,1,57,Female,50.4,171,117
+Travel041,Keohane,Stage 2,1,3,4,1,37,Female,28.1,119,91
+Travel042,Keohane,Stage 2,1,3,4,1,19,Male,25.1,150,78
+Travel043,Keohane,Stage 2,1,3,4,1,22,Male,40,144,82
+Travel045,Keohane,Stage 2,1,3,4,1,42,Female,33.9,146,104
+Travel046,Keohane,Stage 2,1,3,4,1,45,Male,36.1,148,80
+Travel047,Keohane,Stage 2,1,3,4,1,48,Male,31.7,147,86
+Travel048,Keohane,Stage 2,1,3,4,1,52,Male,40,170,103
+Travel050,Keohane,Stage 2,1,3,4,1,18,Male,20.9,148,71
+Travel053,Keohane,Stage 2,1,3,4,1,36,Male,39.8,155,105
+Travel059,Keohane,Stage 2,1,3,4,1,19,Female,28.2,140,82
+Travel062,Keohane,Stage 2,1,3,4,1,50,Male,43.5,165,84
+Travel063,Keohane,Stage 2,1,3,4,1,49,Female,31.2,142,92
+Travel071,Keohane,Stage 2,1,3,4,1,47,Male,32.7,182,109
+Travel072,Keohane,Stage 2,1,3,4,1,23,Male,29.4,143,53
+Travel075,Keohane,Stage 2,1,3,4,1,49,Female,35.2,135,96
+Travel076,Keohane,Stage 2,1,3,4,1,36,Female,28.8,164,95
+Travel077,Keohane,Stage 2,1,3,4,1,39,Female,36.3,157,100
+Travel079,Keohane,Stage 2,1,3,4,1,47,Female,30.8,143,90
+Travel081,Keohane,Stage 2,1,3,4,1,21,Female,29.1,146,79
+Travel082,Keohane,Stage 2,1,3,4,1,54,Female,37.2,170,91
+Travel083,Keohane,Stage 2,1,3,4,1,61,Female,34.1,163,90
+Travel084,Keohane,Stage 2,1,3,4,1,24,Male,35,166,90
+Travel086,Keohane,Stage 2,1,3,4,1,48,Male,33.4,145,95
+Travel090,Keohane,Stage 2,1,3,4,1,53,Female,35.9,151,89
+Travel093,Keohane,Stage 2,1,3,4,1,58,Female,26.8,191,94
+Travel098,Keohane,Stage 2,1,3,4,1,57,Male,35.1,156,88
+Travel100,Keohane,Stage 2,1,3,4,1,55,Female,32.7,153,91
+Travel101,Keohane,Stage 2,1,3,4,1,31,Male,31.2,155,82
+Travel108,Keohane,Stage 2,1,3,4,1,59,Male,27.8,163,99
+Travel109,Keohane,Stage 2,1,3,4,1,29,Male,29.4,163,95
+Travel113,Keohane,Stage 2,1,3,4,1,25,Male,27.7,125,95
+Travel115,Keohane,Stage 2,1,3,4,1,56,Female,36.3,160,86
+Travel118,Keohane,Stage 2,1,3,4,1,25,Male,27.1,150,75
+Travel119,Keohane,Stage 2,1,3,4,1,28,Male,28.4,150,89
+Travel129,Keohane,Stage 2,1,3,4,1,34,Male,30.7,148,85
+Travel130,Keohane,Stage 2,1,3,4,1,31,Female,32,132,92
+wHAXPI032795-25,ZhuF,Stage 2,1,3,4,1,60,Male,24.75,142,71
+wHAXPI032796-26,ZhuF,Stage 2,1,3,4,1,52,Male,27.08,157,87
+wHAXPI032801-32,ZhuF,Stage 2,1,3,4,1,50,Female,22.43,151,86

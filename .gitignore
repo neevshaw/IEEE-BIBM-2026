@@ -1,0 +1,9 @@
+# Over GitHub's 100 MB file limit
+data/combined_humann_ko_mmuphin_adjusted.tsv
+
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.DS_Store
+~$*
+CLAUDE.md
