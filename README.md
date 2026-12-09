@@ -34,12 +34,6 @@ Samples are grouped by the AHA categories:
 | Stage 1 | SBP 130-139 or DBP 80-89 | 266 |
 | Stage 2 | SBP >= 140 or DBP >= 90 | 201 |
 
-`data/` holds:
-
-- `metacardis_qin_keohane_zhucontrol_metadata.csv`: sample ID, study, age, sex, BMI, SBP, DBP, and a three-level BP group (`Control` / `pHTN` / `HTN`) used as a covariate in batch correction.
-- `metacardis_qin_keohane_zhucontrol_metadata_bp_stages.csv`: the same 871 samples with the AHA category in `condition`.
-- `combined_humann_ko_mmuphin_adjusted.tsv`: MMUPHin-adjusted HUMAnN 3 gene families regrouped to KEGG Orthology (KO), with both community-level and species-stratified rows. It is 176 MB, over GitHub's file size limit, so it is not tracked in git.
-
 ## Butyrate markers
 
 | Route | KEGG Orthology |
@@ -50,38 +44,12 @@ Samples are grouped by the AHA categories:
 
 Each route's abundance is the sum of its KOs, including the shared K00248.
 
-## Layout
+## Methods
 
-```
-paper/      paper and poster PDFs
-figures/    final figures used in the paper and poster
-code/       analysis notebooks (R)
-data/       sample metadata and the adjusted KO table
-results/    output of code/03_butyrate_routes.ipynb
-```
+**Batch correction.** MetaPhlAn 3 species abundances and HUMAnN 3 gene families (regrouped to KEGG Orthology) were batch-corrected with MMUPHin `adjust_batch`, with study as the batch and BP category, age, sex, and BMI as covariates. Study-associated variation was measured before and after correction with PERMANOVA (999 permutations) on Bray-Curtis distances and shown with principal coordinate analysis (Fig. 2).
 
-### Figures
+**Butyrate routes.** Community-level abundances of the buk and but routes, and each species' contribution to the but route, were compared between every pair of BP categories with two-sided Wilcoxon rank-sum tests. P-values were BH-corrected within each of those three families (Fig. 3).
 
-| File | Shows | Paper | Poster |
-|---|---|---|---|
-| `figures/Figure1.tiff` | butyrate KO markers | Fig. 1 | Fig. 1 |
-| `figures/Figure2.tiff` | PCoA before/after batch correction | Fig. 2 | Fig. 4 |
-| `figures/Figure3.tiff` | butyrate routes and *F. plautii* across BP categories | Fig. 3 | Figs. 2 and 3 |
-| `figures/Figure4.tiff` | Shannon diversity across BP categories | Fig. 4 | Fig. 5 |
+**Alpha diversity.** The Shannon index was computed for each sample from the batch-corrected MetaPhlAn 3 species abundances and compared between every pair of BP categories with two-sided Wilcoxon rank-sum tests and BH correction (Fig. 4).
 
-### Notebooks
-
-1. `01_batch_correction_metaphlan.ipynb`: fetches MetaPhlAn 3 species abundances, runs MMUPHin `adjust_batch` (batch = study; covariates = BP group, age, sex, BMI), and reports PERMANOVA R^2 for study before and after correction.
-2. `02_batch_correction_humann.ipynb`: the same steps on community-level HUMAnN 3 pathway abundances, plus the PCoA plots in Figure 2.
-3. `03_butyrate_routes.ipynb`: two-sided Wilcoxon rank-sum tests between every pair of BP categories for the buk route, the but route, and each species' contribution to the but route. P-values are BH-corrected within each of those three families. Writes Figure 3, its single panels, and the test results (`all_KO_species_pairwise_tests.tsv`) to `results/butyrate_routes/`.
-
-## Running the code
-
-The notebooks use an R kernel in Jupyter (R 4.5). Run them from inside `code/`.
-
-R packages:
-
-- Bioconductor: `curatedMetagenomicData`, `MMUPHin`
-- CRAN: `vegan`, `ape`, `patchwork`, `ggplot2`, `dplyr`, `magrittr`, `data.table`, `tidyverse`, `ggpubr`, `rstatix`, `scales`
-
-Notebooks 01 and 02 download their profiles from curatedMetagenomicData. Notebook 03 needs `data/combined_humann_ko_mmuphin_adjusted.tsv`.
+All analyses were done in R with `curatedMetagenomicData`, `MMUPHin`, `vegan`, `ape`, `ggplot2`, `ggpubr`, and `rstatix`.

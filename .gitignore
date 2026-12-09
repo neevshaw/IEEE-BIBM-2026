@@ -1,4 +1,7 @@
 # Over GitHub's 100 MB file limit
+data/combined_gene_families.csv
+data/combined_gene_families.tsv
+data/combined_humann_ko_named.tsv
 data/combined_humann_ko_mmuphin_adjusted.tsv
 
 .ipynb_checkpoints/
