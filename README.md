@@ -2,8 +2,8 @@
 
 Code, figures, paper, and poster for *Species-Resolved Gut Microbial Butyrogenic Potential Varies Across Hypertension Severity: A Cross-Cohort Metagenomic Analysis* (Neil Shaw and Neev Shaw, IEEE BIBM 2026).
 
-- [Paper](paper/Shaw-IEEE-BIBM-2026-UGHS.pdf)
-- [Poster](paper/S59220_poster.pdf)
+- <a href="paper/Shaw-IEEE-BIBM-2026-UGHS.pdf" target="_blank">Paper</a>
+- <a href="paper/S59220_poster.pdf" target="_blank">Poster</a>
 
 ## Summary
 
@@ -16,7 +16,7 @@ Butyrate is a short-chain fatty acid made by gut bacteria and has been linked to
 
 ## Data
 
-Taxonomic (MetaPhlAn 3) and functional (HUMAnN 3) profiles come from the [curatedMetagenomicData](https://waldronlab.io/curatedMetagenomicData/) R package. Blood pressure was not in curatedMetagenomicData for every sample, so systolic and diastolic BP were taken from each study's publication and supplementary data and matched to sample IDs.
+Taxonomic (MetaPhlAn 3) and functional (HUMAnN 3) profiles come from the <a href="https://waldronlab.io/curatedMetagenomicData/" target="_blank">curatedMetagenomicData</a> R package. Blood pressure was not in curatedMetagenomicData for every sample, so systolic and diastolic BP were taken from each study's publication and supplementary data and matched to sample IDs.
 
 | Cohort | curatedMetagenomicData study | Country | Samples |
 |---|---|---|---|
